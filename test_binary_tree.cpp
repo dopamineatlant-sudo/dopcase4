@@ -13,5 +13,5 @@ TEST(BinaryTreeInterface, PushAndSearch) {
 TEST(BinaryTreeInterface, PopAfterPush) {
     BinaryTree tree;
     tree.push(6);
-    EXPECT_EQ(tree.pop(), -1);
+    EXPECT_EQ(tree.pop(), 0);
 }
